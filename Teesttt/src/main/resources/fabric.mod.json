@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "yourmod",
+  "version": "1.0.0",
+  "name": "Client Mod",
+  "description": "Advanced client mod with click GUI",
+  "authors": ["DenisGadasin"],
+  "environment": "client",
+  "entrypoints": {
+    "main": ["yourmod.YourMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.14.0",
+    "minecraft": "1.20.1",
+    "java": ">=17"
+  },
+  "suggests": {
+    "fabric-api": "*"
+  }
+}
